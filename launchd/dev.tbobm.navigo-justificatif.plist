@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!--
-  Example launchd job: runs `fetch` then `prefill` on the 10th of every
-  month at 09:00, so the justificatif is ready well before most HR
-  deadlines (commonly the 20th).
+  Example launchd job: runs `fetch` then `prefill` on the 18th of every
+  month at 09:00, a couple of days ahead of most HR deadlines (commonly
+  the 20th) so there's still time to react if a run fails.
 
   The label "dev.tbobm.navigo-justificatif" is a reverse-DNS identifier —
   if you fork this, rename the file and the Label below to your own
@@ -41,7 +41,7 @@
     <key>StartCalendarInterval</key>
     <dict>
         <key>Day</key>
-        <integer>10</integer>
+        <integer>18</integer>
         <key>Hour</key>
         <integer>9</integer>
         <key>Minute</key>
