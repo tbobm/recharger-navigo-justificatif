@@ -44,7 +44,7 @@ session expires, `fetch` sends a macOS notification telling you to re-run
 ## Scheduling on macOS
 
 See [`launchd/dev.tbobm.navigo-justificatif.plist`](launchd/dev.tbobm.navigo-justificatif.plist)
-for a ready-to-install job that runs `fetch` then `prefill` on the 10th of
+for a ready-to-install job that runs `fetch` then `prefill` on the 18th of
 each month — install/verify/uninstall steps are in its header comment.
 
 ## Scope, on purpose
